@@ -74,5 +74,3 @@ CDN/
 - Amazon CloudFront Documentation.
 - IETF RFC 9111 – HTTP Caching.
 
----
-
