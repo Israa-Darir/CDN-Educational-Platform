@@ -1,5 +1,5 @@
-                                    CDN Educational Platform _ موقع تفاعلي حول شبكات توصيل المحتوى
-                                                                                  
+CDN Educational Platform  _  موقع تفاعلي حول شبكات توصيل المحتوى
+-                                                                                  
 إعداد الطالبة: إسراء خالد ضرير . 
 إشراف: م. عبد الله الحاج عمر .
 الجامعة: جامعة باشاك شهير .
@@ -31,18 +31,18 @@
 هيكل المشروع
 ---
 
-CDN/
-├── index.php
-├── README.md
-├── README.txt
-├── assets/
-│   └── js/
-│       └── app.js
-├── data/
-│   └── content.php
-├── Research-CDN.pdf
-├── Research-CDN.docx
-└── CDN-Presentation.pptx
+                                                  CDN/
+                                                  ├── index.php
+                                                  ├── README.md
+                                                  ├── README.txt
+                                                  ├── assets/
+                                                  │   └── js/
+                                                  │       └── app.js
+                                                  ├── data/
+                                                  │   └── content.php
+                                                  ├── Research-CDN.pdf
+                                                  ├── Research-CDN.docx
+                                                  └── CDN-Presentation.pptx
 
 التقنيات المستخدمة
 ---
